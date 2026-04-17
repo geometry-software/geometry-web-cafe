@@ -1,0 +1,505 @@
+<!-- index.html -->
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Casa Grão Café</title>
+  <meta
+    name="description"
+    content="Cafeteria artesanal com cafés especiais, brunch, almoço, doces caseiros e delivery em São Paulo."
+  />
+  <link rel="preconnect" href="https://images.unsplash.com" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header" id="topo">
+    <div class="container header-inner">
+      <a href="#topo" class="brand" aria-label="Casa Grão Café">
+        <span class="brand-mark">CG</span>
+        <span class="brand-copy">
+          <strong>Casa Grão</strong>
+          <small>Café & Cozinha</small>
+        </span>
+      </a>
+
+      <button class="menu-toggle" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="site-nav">
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="site-nav" id="site-nav" aria-label="Menu principal">
+        <a href="#hero" class="nav-link active">Início</a>
+        <a href="#menu" class="nav-link">Menu</a>
+        <a href="#almoco" class="nav-link">Almoço</a>
+        <a href="#delivery" class="nav-link">Delivery</a>
+        <a href="#ambiente" class="nav-link">Ambiente</a>
+        <a href="#contato" class="nav-link">Contato</a>
+      </nav>
+
+      <a href="#delivery" class="header-cta">Pedir agora</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="hero">
+      <div class="container hero-layout">
+        <div class="hero-copy reveal">
+          <p class="eyebrow">Café especial • almoço • delivery</p>
+          <h1>
+            Um café bonito,
+            acolhedor e
+            feito para ficar.
+          </h1>
+          <p class="hero-text">
+            Cafés especiais, brunch, pratos de almoço, doces da casa e delivery em uma cafeteria pensada para rotina real:
+            manhãs tranquilas, encontros leves e comida boa de verdade.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#menu" class="btn btn-dark">Ver menu</a>
+            <a href="#delivery" class="btn btn-accent">Pedir delivery</a>
+          </div>
+
+          <div class="hero-meta">
+            <div>
+              <strong>Seg a Sex</strong>
+              <span>08h às 20h</span>
+            </div>
+            <div>
+              <strong>Sábado</strong>
+              <span>09h às 18h</span>
+            </div>
+            <div>
+              <strong>Pinheiros</strong>
+              <span>São Paulo</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-media reveal">
+          <figure class="hero-main-photo">
+            <img
+              src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=1400&q=80"
+              alt="Mesa com café e brunch em cafeteria"
+            />
+          </figure>
+
+          <div class="hero-side">
+            <figure class="hero-small-photo">
+              <img
+                src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80"
+                alt="Barista preparando café"
+              />
+            </figure>
+
+            <div class="hero-note">
+              <strong>Café especial e cozinha leve.</strong>
+              <p>Do espresso da manhã ao almoço do dia, tudo com sabor claro e apresentação simples e bonita.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="intro-strip">
+      <div class="container intro-grid">
+        <article class="intro-card reveal">
+          <strong>Cafés especiais</strong>
+          <p>Grãos selecionados, métodos filtrados e bebidas clássicas bem executadas.</p>
+        </article>
+        <article class="intro-card reveal">
+          <strong>Almoço da casa</strong>
+          <p>Pratos equilibrados, frescos e pensados para quem quer comer bem sem complicação.</p>
+        </article>
+        <article class="intro-card reveal">
+          <strong>Entrega rápida</strong>
+          <p>Delivery para café da manhã, almoço, sobremesas e pedidos do dia a dia.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section menu-section" id="menu">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">Menu</p>
+          <h2>Favoritos da casa, organizados de forma simples e fácil de visualizar.</h2>
+          <p>
+            Um recorte do cardápio com cafés, bebidas geladas, brunch, sobremesas e itens para qualquer hora do dia.
+          </p>
+        </div>
+
+        <div class="menu-tabs reveal" role="tablist" aria-label="Categorias do menu">
+          <button class="menu-tab is-active" type="button" data-category="cafes">Cafés</button>
+          <button class="menu-tab" type="button" data-category="bebidas">Bebidas geladas</button>
+          <button class="menu-tab" type="button" data-category="brunch">Brunch</button>
+          <button class="menu-tab" type="button" data-category="doces">Doces</button>
+        </div>
+
+        <div class="menu-panel reveal" id="menu-panel">
+          <div class="menu-list is-visible" data-list="cafes">
+            <article class="menu-item">
+              <div>
+                <h3>Espresso da Casa</h3>
+                <p>Intenso, equilibrado e com finalização achocolatada.</p>
+              </div>
+              <strong>R$ 8</strong>
+            </article>
+            <article class="menu-item">
+              <div>
+                <h3>Cappuccino Cremoso</h3>
+                <p>Espresso, leite vaporizado e espuma aveludada.</p>
+              </div>
+              <strong>R$ 15</strong>
+            </article>
+            <article class="menu-item">
+              <div>
+                <h3>Flat White</h3>
+                <p>Café encorpado com leite texturizado em proporção mais curta.</p>
+              </div>
+              <strong>R$ 16</strong>
+            </article>
+            <article class="menu-item">
+              <div>
+                <h3>V60 do Dia</h3>
+                <p>Extração filtrada com perfil limpo e notas sazonais.</p>
+              </div>
+              <strong>R$ 18</strong>
+            </article>
+          </div>
+
+          <div class="menu-list" data-list="bebidas">
+            <article class="menu-item">
+              <div>
+                <h3>Cold Brew</h3>
+                <p>Café extraído a frio, leve, refrescante e menos ácido.</p>
+              </div>
+              <strong>R$ 17</strong>
+            </article>
+            <article class="menu-item">
+              <div>
+                <h3>Latte Gelado</h3>
+                <p>Espresso, leite e gelo em versão suave e cremosa.</p>
+              </div>
+              <strong>R$ 16</strong>
+            </article>
+            <article class="menu-item">
+              <div>
+                <h3>Matcha Citrus</h3>
+                <p>Matcha, água tônica e toque cítrico.</p>
+              </div>
+              <strong>R$ 19</strong>
+            </article>
+            <article class="menu-item">
+              <div>
+                <h3>Chá Gelado da Casa</h3>
+                <p>Infusão natural com frutas e ervas frescas.</p>
+              </div>
+              <strong>R$ 14</strong>
+            </article>
+          </div>
+
+          <div class="menu-list" data-list="brunch">
+            <article class="menu-item">
+              <div>
+                <h3>Toast de Avocado</h3>
+                <p>Pão artesanal, avocado temperado, ovo poché e folhas.</p>
+              </div>
+              <strong>R$ 29</strong>
+            </article>
+            <article class="menu-item">
+              <div>
+                <h3>Ovos Cremosos da Casa</h3>
+                <p>Ovos mexidos, sourdough tostado e salada fresca.</p>
+              </div>
+              <strong>R$ 26</strong>
+            </article>
+            <article class="menu-item">
+              <div>
+                <h3>Sanduíche de Frango Assado</h3>
+                <p>Pão focaccia, frango desfiado, aioli e rúcula.</p>
+              </div>
+              <strong>R$ 31</strong>
+            </article>
+            <article class="menu-item">
+              <div>
+                <h3>Bowl de Iogurte e Frutas</h3>
+                <p>Iogurte natural, granola da casa, frutas e mel.</p>
+              </div>
+              <strong>R$ 24</strong>
+            </article>
+          </div>
+
+          <div class="menu-list" data-list="doces">
+            <article class="menu-item">
+              <div>
+                <h3>Bolo de Cenoura</h3>
+                <p>Fatia generosa com cobertura cremosa de chocolate.</p>
+              </div>
+              <strong>R$ 14</strong>
+            </article>
+            <article class="menu-item">
+              <div>
+                <h3>Cookie de Chocolate</h3>
+                <p>Macio por dentro, assado diariamente.</p>
+              </div>
+              <strong>R$ 10</strong>
+            </article>
+            <article class="menu-item">
+              <div>
+                <h3>Torta Basca</h3>
+                <p>Queijo cremoso com textura leve e caramelização suave.</p>
+              </div>
+              <strong>R$ 18</strong>
+            </article>
+            <article class="menu-item">
+              <div>
+                <h3>Banana Bread</h3>
+                <p>Receita da casa, úmida e equilibrada.</p>
+              </div>
+              <strong>R$ 13</strong>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section lunch-section" id="almoco">
+      <div class="container lunch-layout">
+        <div class="lunch-copy reveal">
+          <p class="eyebrow">Almoço</p>
+          <h2>Pratos de almoço que fazem sentido para o dia a dia.</h2>
+          <p>
+            Cozinha leve, bem servida e com combinações que funcionam tanto para uma pausa tranquila quanto para um almoço de trabalho.
+          </p>
+
+          <div class="lunch-list">
+            <article>
+              <strong>Prato do dia</strong>
+              <span>Proteína, acompanhamento, salada e opção vegetariana.</span>
+            </article>
+            <article>
+              <strong>Salada morna de frango</strong>
+              <span>Folhas, legumes assados, frango grelhado e molho da casa.</span>
+            </article>
+            <article>
+              <strong>Massa fresca da semana</strong>
+              <span>Receita sazonal com molho leve e ingredientes frescos.</span>
+            </article>
+            <article>
+              <strong>Quiche + salada</strong>
+              <span>Uma opção prática, bonita e equilibrada para o almoço.</span>
+            </article>
+          </div>
+        </div>
+
+        <figure class="lunch-photo reveal">
+          <img
+            src="https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=1200&q=80"
+            alt="Prato de almoço servido em cafeteria"
+          />
+        </figure>
+      </div>
+    </section>
+
+    <section class="section delivery-section" id="delivery">
+      <div class="container delivery-layout">
+        <div class="delivery-copy reveal">
+          <p class="eyebrow">Delivery</p>
+          <h2>Peça café, almoço e sobremesa sem perder a experiência da casa.</h2>
+          <p>
+            Embalagens bem pensadas, pedidos organizados e opções para manhã, almoço e fim de tarde.
+          </p>
+
+          <div class="delivery-actions">
+            <a href="https://wa.me/5511998765432" target="_blank" rel="noopener noreferrer" class="btn btn-accent">
+              Pedir pelo WhatsApp
+            </a>
+            <a href="#menu" class="btn btn-dark">Ver menu completo</a>
+          </div>
+
+          <ul class="delivery-points">
+            <li>Entrega em Pinheiros, Jardins e Vila Madalena</li>
+            <li>Pedido mínimo para delivery: R$ 35</li>
+            <li>Combos de café da manhã e almoço executivo</li>
+          </ul>
+        </div>
+
+        <div class="delivery-card reveal">
+          <h3>Mais pedidos</h3>
+          <div class="delivery-item">
+            <span>Combo café da manhã</span>
+            <strong>R$ 34</strong>
+          </div>
+          <div class="delivery-item">
+            <span>Prato executivo + bebida</span>
+            <strong>R$ 42</strong>
+          </div>
+          <div class="delivery-item">
+            <span>Toast + latte gelado</span>
+            <strong>R$ 31</strong>
+          </div>
+          <div class="delivery-item">
+            <span>Cookie + cappuccino</span>
+            <strong>R$ 23</strong>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section atmosphere-section" id="ambiente">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">Ambiente</p>
+          <h2>Um espaço confortável, claro e com ritmo de cafeteria de verdade.</h2>
+          <p>
+            Mesas bem distribuídas, balcão acolhedor, luz natural e atmosfera boa tanto para pausa rápida quanto para ficar mais tempo.
+          </p>
+        </div>
+
+        <div class="atmosphere-grid">
+          <figure class="atmosphere-photo large reveal">
+            <img
+              src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?auto=format&fit=crop&w=1400&q=80"
+              alt="Interior de cafeteria moderna"
+            />
+          </figure>
+          <figure class="atmosphere-photo reveal">
+            <img
+              src="https://images.unsplash.com/photo-1442512595331-e89e73853f31?auto=format&fit=crop&w=1000&q=80"
+              alt="Mesa com cafés e doces"
+            />
+          </figure>
+          <figure class="atmosphere-photo reveal">
+            <img
+              src="https://images.unsplash.com/photo-1453614512568-c4024d13c247?auto=format&fit=crop&w=1000&q=80"
+              alt="Balcão de cafeteria"
+            />
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section contact-section" id="contato">
+      <div class="container contact-layout">
+        <div class="contact-copy reveal">
+          <p class="eyebrow">Contato</p>
+          <h2>Venha tomar um café, almoçar ou pedir no delivery.</h2>
+          <p>
+            Estamos em Pinheiros, com atendimento no salão, retirada no balcão e entrega para a região.
+          </p>
+
+          <div class="contact-meta">
+            <div>
+              <strong>Endereço</strong>
+              <span>Rua dos Pinheiros, 414 — Pinheiros, São Paulo - SP</span>
+            </div>
+            <div>
+              <strong>Telefone</strong>
+              <a href="tel:+551130301212">(11) 3030-1212</a>
+            </div>
+            <div>
+              <strong>WhatsApp</strong>
+              <a href="https://wa.me/5511998765432" target="_blank" rel="noopener noreferrer">(11) 99876-5432</a>
+            </div>
+          </div>
+        </div>
+
+        <form class="contact-form reveal" id="contact-form" novalidate>
+          <div class="field-grid">
+            <div class="field">
+              <label for="nome">Nome</label>
+              <input type="text" id="nome" name="nome" placeholder="Seu nome" required />
+              <small class="error-message"></small>
+            </div>
+            <div class="field">
+              <label for="telefone">Telefone</label>
+              <input type="tel" id="telefone" name="telefone" placeholder="(11) 99999-9999" required />
+              <small class="error-message"></small>
+            </div>
+          </div>
+
+          <div class="field-grid">
+            <div class="field">
+              <label for="email">E-mail</label>
+              <input type="email" id="email" name="email" placeholder="voce@exemplo.com" required />
+              <small class="error-message"></small>
+            </div>
+            <div class="field">
+              <label for="assunto">Assunto</label>
+              <select id="assunto" name="assunto" required>
+                <option value="">Selecione</option>
+                <option>Reserva de mesa</option>
+                <option>Delivery</option>
+                <option>Eventos pequenos</option>
+                <option>Dúvida geral</option>
+              </select>
+              <small class="error-message"></small>
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="mensagem">Mensagem</label>
+            <textarea id="mensagem" name="mensagem" rows="5" placeholder="Conte como podemos ajudar"></textarea>
+            <small class="error-message"></small>
+          </div>
+
+          <button type="submit" class="btn btn-dark btn-full">Enviar mensagem</button>
+          <p class="form-status" id="form-status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-layout">
+      <div>
+        <a href="#topo" class="brand">
+          <span class="brand-mark">CG</span>
+          <span class="brand-copy">
+            <strong>Casa Grão</strong>
+            <small>Café & Cozinha</small>
+          </span>
+        </a>
+        <p class="footer-text">
+          Café especial, brunch, almoço e delivery em uma casa pensada para acolher bem e servir com consistência.
+        </p>
+      </div>
+
+      <div>
+        <h3>Explorar</h3>
+        <ul>
+          <li><a href="#menu">Menu</a></li>
+          <li><a href="#almoco">Almoço</a></li>
+          <li><a href="#delivery">Delivery</a></li>
+          <li><a href="#ambiente">Ambiente</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h3>Contato</h3>
+        <ul>
+          <li><a href="tel:+551130301212">(11) 3030-1212</a></li>
+          <li><a href="mailto:contato@casagrao.com.br">contato@casagrao.com.br</a></li>
+          <li><a href="https://wa.me/5511998765432" target="_blank" rel="noopener noreferrer">WhatsApp</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h3>Horários</h3>
+        <ul>
+          <li>Seg a Sex: 08h às 20h</li>
+          <li>Sábado: 09h às 18h</li>
+          <li>Domingo: 09h às 15h</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>© <span id="current-year"></span> Casa Grão Café. Todos os direitos reservados.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
